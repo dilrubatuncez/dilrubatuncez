@@ -49,7 +49,7 @@ Computer Engineering graduate building mobile and web applications with a focus 
 
 - 💼 LinkedIn: [dilruba-tuncez](https://www.linkedin.com/in/dilruba-tuncez-869b24200)
 - 🌐 Web: [clariolaw.com](https://clariolaw.com)
-
+- 🎮 Sudoku Hub: https://play.google.com/store/apps/details?id=com.sudokuhub.puzzle
 ---
 
 ✨ Open to remote opportunities in mobile and frontend development ✨
