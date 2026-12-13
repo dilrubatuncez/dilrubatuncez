@@ -11,7 +11,7 @@ Computer Engineering graduate building mobile and web applications with a focus 
 
 ### 👩‍💻 About Me
 
-- 💼 Mobile & Web App Developer at **Flowmaxi**
+- 💼 Mobile & Web App Developer
 - 📱 Building **engineering calculation apps** for iOS & Android with Flutter/Dart
 - ⚖️ Developed **Clariolaw** — a SaaS web application for lawyers
 - 🎨 Passionate about **frontend design** and intuitive user experiences
