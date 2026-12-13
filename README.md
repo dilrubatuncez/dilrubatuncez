@@ -39,7 +39,7 @@ Computer Engineering graduate building mobile and web applications with a focus 
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| Flowmaxi | Engineering calculation mobile app (iOS & Android) | Flutter, Dart |
+| Flowmaxi Engineering Hub:Valve Sizing | Engineering calculation mobile app (iOS & Android) | Flutter, Dart |
 | Clariolaw | SaaS web application for lawyers | JavaScript |
 | It’s The Seasons | iOS app — seasonal food & vegetable guide | Swift |
 
